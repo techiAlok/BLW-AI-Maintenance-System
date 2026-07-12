@@ -132,15 +132,3 @@ Log in with the credentials printed by the seed script
 (default: `admin@blw.gov.in` / `Admin@12345` — **change immediately**).
 
 ---
-
-## Next Modules (awaiting your confirmation)
-
-2. Ticket Management (CRUD, Multer image uploads, auto-generated Ticket ID)
-3. Dashboard (stats cards, pie chart, monthly graph, recent activity)
-4. AI Features (categorization, cause/solution/priority suggestions, summary)
-5. Reports (daily/weekly/monthly, PDF/Excel export)
-6. User Management (Admin CRUD for Engineers)
-7. Notifications (assigned/updated/closed)
-
-Reply to proceed to **Module 2: Ticket Management**, or request changes to
-Module 1 first.
